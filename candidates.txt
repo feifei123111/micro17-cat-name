@@ -1,0 +1,15 @@
+Contest: Your Cat's Name and Why It's Called That: One Line
+Slug: u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0
+Gate: one entry, 1-280 characters, written to /output/entry.txt
+Deadline (CST): 2026-12-08 01:30 | Prize: $2 | Fee: none (entryFeeUsd=null, verified live)
+
+1. Chairman Meow — because he attends every meeting I take, sits directly on the keyboard, and vetoes my pull requests by walking across them. (139 chars) -> CHOSEN
+   -> CHOSEN. A name with a visible reason: the title is earned in one stroke (meetings + keyboard veto), specific to this cat's behaviour, and the punch lands in the last words.
+2. Mimi — she arrived answering to it before we'd chosen a name; the breeder said it once and she has refused every other name since. (130 chars)
+   -> Honest and sweet, but the story is gentle where the brief rewards memorable; it charms rather than lands.
+3. Kevin — because nothing humbles a creature faster than watching a majestic predator come running when you shout 'Kevin, dinner!' (128 chars)
+   -> Funny bathos, but the joke is about the name 'Kevin', not about this cat; any cat could be Kevin.
+4. Professor Biscuits — he kneads the sofa every night like he's grading it, and the sofa has never once passed. (109 chars)
+   -> A vivid habit, yet 'kneads like grading' needs a beat to parse; the Chairman line is understood the instant it is read.
+5. Tofu — white, square-ish, and completely unbothered by everything, including the vet. (85 chars)
+   -> Short and visual, but 'unbothered' is a generic cat trait; it paints a type, not a specific cat.
